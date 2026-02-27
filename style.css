@@ -1,0 +1,43 @@
+body {
+  background: #0f172a; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+ font-family: sans-serif;
+}
+
+.bento-container {
+ 
+gap: 10px;
+display: grid;
+
+
+}
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 20px;
+  color: white;
+  display: flex;
+   justify-content: center;
+   flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+  width: 30vw;
+}
+ 
+
+.card:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.1);
+
+}
+ 
+
+
+ 
+
+
+ 
